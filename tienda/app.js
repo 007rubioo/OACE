@@ -81,13 +81,23 @@ function pintarEntrega() {
     `Pídelo hoy y recíbelo entre el <strong>${fechaCorta(sumarDiasLaborables(hoy, 3))}</strong> ` +
     `y el <strong>${fechaCorta(sumarDiasLaborables(hoy, 6))}</strong>`;
 
-  const limite = new Date(TIENDA.fechaLimiteNavidad);
-  const dias = Math.ceil((limite - hoy) / 86400000);
+  // Cuenta atrás: primero Navidad y, cuando pasa, Reyes
   const el = $("#anuncio-navidad");
-  if (dias < 0) el.textContent = "30 días para devolverla";
-  else if (dias === 0) el.textContent = "Último día para recibirlo antes de Navidad";
-  else
-    el.textContent = `Quedan ${dias} días para pedir y recibirlo antes de Navidad`;
+  const fechas = [
+    [TIENDA.fechaLimiteNavidad, "Navidad"],
+    [TIENDA.fechaLimiteReyes, "Reyes"],
+  ];
+  for (const [fecha, fiesta] of fechas) {
+    if (!fecha) continue;
+    const dias = Math.ceil((new Date(fecha) - hoy) / 86400000);
+    if (dias < 0) continue;
+    el.textContent =
+      dias === 0
+        ? `Último día para recibirlo antes de ${fiesta}`
+        : `Quedan ${dias} días para pedir y recibirlo antes de ${fiesta}`;
+    return;
+  }
+  el.textContent = "30 días para devolverlo";
 }
 
 // ---------- Ficha de producto ----------
@@ -111,7 +121,7 @@ function pintarProducto() {
     .map(
       (x) =>
         `<button class="color ${x.id === v.id ? "activo" : ""}" data-color="${x.id}" ` +
-        `style="background:${x.tono}" aria-label="${escapar(x.nombre)}" aria-pressed="${x.id === v.id}"></button>`
+        `style="background:${x.muestra || x.tono}" aria-label="${escapar(x.nombre)}" aria-pressed="${x.id === v.id}"></button>`
     )
     .join("");
 

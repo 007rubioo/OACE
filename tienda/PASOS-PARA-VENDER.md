@@ -5,25 +5,25 @@ Solo tienes que rellenar la configuración de `productos.js`. Sigue los pasos en
 
 ---
 
-## Paso 1 — Proveedor del rizador sin calor
+## Paso 1 — Proveedor del proyector de nieve (¡urgente: es temporada!)
 
-Es un producto muy común, así que hay muchos proveedores. Lo importante es que **envíe desde Europa**: si sale desde China tarda 10–20 días y no llega a Navidad.
+Hoy es 3 de diciembre: para vender en Navidad y Reyes **necesitas un proveedor con stock en Europa esta misma semana**. Si sale desde China (10–20 días) no llega a tiempo.
 
 | Opción | Qué es | Cómo encontrarlo |
 |---|---|---|
-| **A. CJdropshipping** (recomendada para empezar) | Dropshipping: tú no tocas el producto. Tiene almacenes en la UE | Busca "heatless curling rod" y filtra por **Ship from: Poland / Germany / Spain**. Pide 1–2 muestras |
-| **B. Qogita** (B2B, UE) | Mayorista europeo. Tiene un rizador sin calor de espuma y microfibra (marca COOLCURL) con código de barras polaco | qogita.com → busca "heatless curling rod" (necesitas registrarte como empresa) |
-| **C. Comprar 20–30 unidades** y enviarlas tú | Es ligero y barato: puedes tener stock en casa | AliExpress o Alibaba (proveedores con "Envío desde España"). Envías tú con Correos en 1–3 días |
+| **A. CJdropshipping** (la más rápida para empezar) | Dropshipping con almacenes en la UE | Busca "snowflake projector" o "christmas projector light" y filtra por **Ship from: Poland / Germany / Spain**. Elige uno con plazo a España de 3–7 días |
+| **B. Comprar 20–40 unidades en stock** | Las tienes en casa y las envías tú con Correos o SEUR en 1–3 días | AliExpress con filtro **"Envío desde España"**, o mayoristas en Alibaba con almacén en la UE |
+| **C. Proveedores de Fruugo, ManoMano o eBay** | Vendedores que ya envían a la UE | Contacta con el vendedor y pregúntale si hace dropshipping o venta al por mayor |
 
-**Mi recomendación:**
-- Pide **muestras de 2 proveedores** de la opción A y quédate con el de mejor satén y relleno.
-- Si los anuncios funcionan, compra stock (opción C), porque así envías en 24 h y ganas más por venta.
+**Elige un proyector LED, no láser.** Los láser tienen normas de seguridad más estrictas.
 
-Antes de vender, comprueba con la muestra:
-- que el relleno sea suave para dormir;
-- que el satén no se enganche;
-- que los coleteros aguanten;
-- que el producto que llega coincida con los textos de la web. Si algo no coincide (lo que incluye, los colores), cámbialo en `productos.js`.
+Antes de comprar, exige al proveedor:
+- **Declaración de conformidad CE** e informes de compatibilidad electromagnética (EMC) y de baja tensión (LVD). Es un aparato eléctrico y la ley lo exige.
+- **Certificado de protección IP65.** Muchos anuncios dicen "IP65" sin serlo, y la web lo promete.
+- **Enchufe europeo, mando con temporizador e instrucciones en español.**
+- Las **especificaciones reales** (efectos, superficie, longitud del cable). Si no coinciden con la web, cámbialas en `index.html` o en `productos.js`.
+
+**Aviso legal de aparatos eléctricos:** quien vende un aparato eléctrico en España puede estar obligado a inscribirse en el **Registro de Aparatos Eléctricos y Electrónicos (RAEE)** y a cumplir la normativa de pilas (el mando lleva pila). Si tu proveedor ya los vende en España, pregúntale si él se hace cargo. Si no, consúltalo con tu gestor.
 
 No pude abrir las webs de los proveedores desde aquí, así que **confirma tú el precio, el stock y los plazos** antes de pagar.
 
@@ -31,9 +31,9 @@ No pude abrir las webs de los proveedores desde aquí, así que **confirma tú e
 
 1. Crea tu cuenta en **stripe.com/es** y verifica tu identidad y tu cuenta bancaria. Para facturar necesitarás estar dado de alta como autónomo.
 2. Ve a **Catálogo de productos → Añadir producto** y crea tres productos con el IVA incluido:
-   - "Rizador sin calor — 1 unidad": 19,95 €
-   - "Rizador sin calor — Pack 2": 29,95 €
-   - "Rizador sin calor — Pack 3": 39,95 €
+   - "Proyector de nieve — 1 unidad": 27,95 €
+   - "Proyector de nieve — Pack 2": 44,95 €
+   - "Proyector de nieve — Pack 3": 59,95 €
 3. Ve a **Payment Links → Nuevo** y crea un enlace por producto. En cada uno:
    - Activa **Recopilar direcciones de envío** (País: España).
    - Activa **Recopilar números de teléfono**, que el transportista los pide.
@@ -44,7 +44,7 @@ No pude abrir las webs de los proveedores desde aquí, así que **confirma tú e
 En cuanto pegues el primer enlace, la web cambia sola a **modo venta**:
 - El botón pasa a ser **"Comprar ahora"** y lleva directamente al pago. Apple Pay y Google Pay funcionan sin configurar nada.
 - Se ocultan el carrito y la cuenta obligatoria, porque cada paso extra hace perder ventas. Stripe ya pide el email y envía el recibo.
-- El **color elegido** te llega en cada pago de Stripe en el campo *client_reference_id* (`rosa`, `champan` o `negro`).
+- El **efecto elegido** te llega en cada pago de Stripe en el campo *client_reference_id* (`blanco`, `hielo` o `color`).
 - Los packs sin enlace no se muestran.
 
 ## Paso 3 — Píxel de Meta, para tus anuncios (unos 10 minutos)
@@ -62,11 +62,11 @@ El píxel solo se activa si el visitante pulsa **"Aceptar"** en el aviso de cook
 ## Paso 4 — Fotos reales
 
 Las fotos reales de tu muestra venden mucho más que la ilustración.
-1. Haz de 4 a 6 fotos:
-   - el rizador solo, sobre fondo claro;
-   - puesto en la cabeza;
-   - el pelo antes y después;
-   - el contenido de la caja con la bolsa de regalo.
+1. Haz de 4 a 6 fotos, **siempre de noche**:
+   - la fachada entera con los copos;
+   - el proyector clavado en el jardín;
+   - el salón o el cuarto de los niños con el efecto;
+   - el contenido de la caja.
 2. Súbelas a `tienda/img/` (formato .jpg, unos 1200 px de ancho).
 3. Escribe sus rutas en `productos.js` → `fotos`. La galería con miniaturas aparece sola.
 
@@ -78,38 +78,39 @@ Las fotos reales de tu muestra venden mucho más que la ilustración.
 
 ## Paso 6 — Publicar
 
-1. Activa GitHub Pages (instrucciones en la conversación) o compra un dominio propio (unos 10 €/año, por ejemplo `sedalia.es`). Un dominio propio da más confianza en los anuncios.
+1. Activa GitHub Pages (instrucciones en la conversación) o compra un dominio propio (unos 10 €/año, por ejemplo `nevia.es`). Un dominio propio da más confianza en los anuncios.
 2. Haz una compra de prueba con el **modo de prueba de Stripe** (tarjeta `4242 4242 4242 4242`).
 3. Comprueba que llegas a la página de gracias y que el evento `Purchase` aparece en el Administrador de eventos.
 
 ## Paso 7 — Cuando entra un pedido
 
-1. Stripe te avisa por email. En el pago verás el pack, el color (`client_reference_id`), la dirección y el teléfono.
+1. Stripe te avisa por email. En el pago verás el pack, el efecto (`client_reference_id`), la dirección y el teléfono.
 2. Pide el producto al proveedor, o envíalo tú si tienes stock.
 3. Envía al cliente un email con el número de seguimiento.
 4. A los 7 días de la entrega, pide una reseña.
 
 ## Números (estimación: confírmalos con tu proveedor)
 
-| | 1 rizador | Pack 2 | Pack 3 |
+| | 1 proyector | Pack 2 | Pack 3 |
 |---|---|---|---|
-| Precio (IVA incluido) | 19,95 € | 29,95 € | 39,95 € |
-| Sin IVA (÷ 1,21) | 16,49 € | 24,75 € | 33,02 € |
-| Producto + envío (estimación) | −8 € | −12 € | −16 € |
-| Comisión de Stripe (~2 %) | −0,55 € | −0,70 € | −0,85 € |
-| **Margen antes de publicidad** | **≈ 8 €** | **≈ 12 €** | **≈ 16 €** |
+| Precio (IVA incluido) | 27,95 € | 44,95 € | 59,95 € |
+| Sin IVA (÷ 1,21) | 23,10 € | 37,15 € | 49,55 € |
+| Producto + envío (estimación) | −14 € | −25 € | −35 € |
+| Comisión de Stripe (~2 %) | −0,65 € | −0,90 € | −1,10 € |
+| **Margen antes de publicidad** | **≈ 8,50 €** | **≈ 11 €** | **≈ 13,50 €** |
 
-Al ser más barato que la lámpara, se vende más fácil, pero **cada venta deja menos**. Por eso el pack de 2 va preseleccionado: es lo que hace rentable el producto.
+Si el proveedor te lo deja más barato de 10 € con envío, el margen sube mucho. Negocia, o compra stock.
 
 ## Para tus anuncios
 
-- **Tu límite (CPA):** si cada venta te cuesta en anuncios más de **10–12 €**, pierdes dinero. Como referencia, el pack de 2 aguanta unos 12 €.
-- **Público:** mujeres de 18 a 45 años en España, con segmentación amplia. Más adelante, prueba también "regalos para mujer" con hombres de 25 a 55.
-- **El vídeo es lo que vende:** antes y después en la misma toma (pelo liso → se lo pone → al día siguiente, ondas).
+- **Tu límite (CPA):** si cada venta te cuesta en anuncios más de **9–11 €**, pierdes dinero.
+- **Hay muy poco tiempo:** empieza ya con 20–30 €/día. Cada día sin anuncios es un día de temporada perdido.
+- **Público:** personas de 25 a 60 años en España con casa o terraza. Usa segmentación amplia y deja que Meta optimice por compra.
+- **El vídeo es lo que vende:** de noche, primero la fachada a oscuras, luego se enciende y aparecen los copos. Filma en horizontal y en vertical.
 - **Ganchos para los primeros 2 segundos:**
-  - "Deja de quemarte el pelo con la plancha"
-  - "Me pongo esto antes de dormir y mira cómo me levanto"
-  - "El regalo de Navidad que todas me están pidiendo"
-  - "Ondas de peluquería por menos de 15 €"
-- **Enlaza los anuncios a la página principal**, que ya trae preseleccionado el pack de 2.
-- **Navidad:** la cuenta atrás de la barra superior acaba el **18 de diciembre**. Ajústala en `fechaLimiteNavidad` según los plazos reales de tu proveedor.
+  - "Mis vecinos creen que he contratado a un decorador"
+  - "Así he decorado toda la fachada en 1 minuto"
+  - "Sin escaleras: la decoración de Navidad más fácil"
+  - "Los niños alucinan cuando lo enciendo"
+- **Fechas:** la barra superior cuenta los días hasta el **15 de diciembre** (Navidad) y luego hasta el **1 de enero** (Reyes). Ajusta `fechaLimiteNavidad` y `fechaLimiteReyes` en `productos.js` a los plazos reales de tu proveedor.
+- **Después de Reyes** las ventas de este producto caen en picado. Para hasta octubre, o cambia a otro producto.
