@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nevia · Proyector de nieve</title>
+  <meta name="description" content="Proyector de copos de nieve LED para fachada, jardín o salón. Se instala en 1 minuto. Envío gratis.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="anuncio">
+    <span>Envío gratis a toda España</span>
+    <span class="sep">·</span>
+    <span id="anuncio-navidad">Pide antes del 18 de diciembre y llega para Navidad</span>
+  </div>
+
+  <header class="cab">
+    <a href="#" class="marca" data-view="inicio">Nev<em>ia</em></a>
+    <nav class="cab-acciones">
+      <span id="saludo" class="saludo"></span>
+      <button id="btn-cuenta" class="enlace">Mi cuenta</button>
+      <button id="btn-pedidos" class="enlace oculto">Mis pedidos</button>
+      <button id="btn-salir" class="enlace oculto">Salir</button>
+      <button id="btn-carrito" class="btn-carrito" aria-label="Abrir carrito">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span id="contador" class="burbuja">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Página de producto ===== -->
+    <div id="vista-inicio" class="vista">
+      <section class="hero">
+        <div class="galeria">
+          <div class="foto" id="foto">
+            <svg id="ilustracion" viewBox="0 0 400 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Proyector de nieve iluminando la fachada de una casa con copos">
+              <defs>
+                <symbol id="copo" viewBox="-12 -12 24 24">
+                  <g stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none">
+                    <path d="M0 -10V10M-8.7 -5L8.7 5M-8.7 5L8.7 -5"/>
+                    <path d="M-3 -8L0 -5L3 -8M-3 8L0 5L3 8M-8.4 -1.3L-4.3 -2.5L-5.4 -6.6M8.4 1.3L4.3 2.5L5.4 6.6M-8.4 1.3L-4.3 2.5L-5.4 6.6M8.4 -1.3L4.3 -2.5L5.4 -6.6"/>
+                  </g>
+                </symbol>
+                <linearGradient id="haz" x1="0" y1="1" x2="1" y2="0">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <!-- estrellas -->
+              <g fill="#ffffff" opacity=".6">
+                <circle cx="40" cy="40" r="1.6"/><circle cx="120" cy="22" r="1.2"/><circle cx="350" cy="36" r="1.6"/>
+                <circle cx="300" cy="70" r="1.1"/><circle cx="70" cy="95" r="1.1"/>
+              </g>
+              <!-- casa -->
+              <path d="M110 150 L250 60 L390 150 Z" fill="#1d2a44"/>
+              <path d="M110 150 L250 60 L390 150" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+              <rect x="128" y="148" width="244" height="210" fill="#253556"/>
+              <rect x="160" y="190" width="56" height="62" rx="4" fill="#ffcf7a"/>
+              <path d="M188 190V252M160 221H216" stroke="#253556" stroke-width="4"/>
+              <rect x="285" y="230" width="52" height="128" rx="4" fill="#1a2640"/>
+              <circle cx="327" cy="296" r="3" fill="#ffcf7a"/>
+              <!-- haz de luz -->
+              <path d="M62 356 L140 140 L372 140 L372 330 Z" fill="url(#haz)" class="anim haz"/>
+              <!-- copos proyectados -->
+              <g class="anim copos">
+                <use href="#copo" x="140" y="160" width="26" height="26" class="copo-a"/>
+                <use href="#copo" x="196" y="128" width="20" height="20" class="copo-b"/>
+                <use href="#copo" x="250" y="168" width="30" height="30" class="copo-a"/>
+                <use href="#copo" x="318" y="150" width="22" height="22" class="copo-b"/>
+                <use href="#copo" x="232" y="214" width="20" height="20" class="copo-b"/>
+                <use href="#copo" x="150" y="266" width="22" height="22" class="copo-b"/>
+                <use href="#copo" x="230" y="282" width="28" height="28" class="copo-a"/>
+                <use href="#copo" x="340" y="200" width="18" height="18" class="copo-a"/>
+                <use href="#copo" x="292" y="300" width="20" height="20" class="copo-b"/>
+                <use href="#copo" x="196" y="320" width="16" height="16" class="copo-a"/>
+                <use href="#copo" x="352" y="262" width="22" height="22" class="copo-b"/>
+              </g>
+              <!-- nieve en el suelo -->
+              <path d="M0 360 Q100 344 200 358 T400 352 V420 H0 Z" fill="#eef4ff"/>
+              <!-- proyector -->
+              <g transform="translate(62 360)">
+                <rect x="-4" y="6" width="8" height="30" fill="#2b2f36"/>
+                <rect x="-22" y="-22" width="44" height="32" rx="10" fill="#2b2f36" transform="rotate(-35)"/>
+                <circle cx="9" cy="-14" r="9" class="sombra-relleno"/>
+                <circle cx="9" cy="-14" r="4.5" fill="#ffffff"/>
+              </g>
+            </svg>
+          </div>
+          <ul class="sellos">
+            <li><strong>1 min</strong><span>Para instalarlo</span></li>
+            <li><strong>IP65</strong><span>Resiste lluvia y frío</span></li>
+            <li><strong>Mando</strong><span>Con temporizador</span></li>
+          </ul>
+        </div>
+
+        <div class="compra">
+          <p class="eyebrow">Decoración de Navidad · Exterior e interior</p>
+          <h1 id="nombre-producto">Proyector de nieve Nevia</h1>
+          <p class="sub" id="subtitulo"></p>
+
+          <div class="precio-fila">
+            <span class="precio" id="precio"></span>
+            <span class="ahorro oculto" id="ahorro"></span>
+          </div>
+          <p class="iva">IVA incluido · Envío gratis</p>
+
+          <fieldset class="opcion">
+            <legend>Efecto: <strong id="color-nombre"></strong></legend>
+            <div class="colores" id="colores"></div>
+          </fieldset>
+
+          <fieldset class="opcion">
+            <legend>Elige tu pack</legend>
+            <div class="packs" id="packs"></div>
+          </fieldset>
+
+          <button id="btn-anadir" class="btn btn-grande">Añadir al carrito</button>
+          <p class="entrega" id="entrega"></p>
+          <p class="pago-seguro oculto" id="pago-seguro">Pago seguro con tarjeta, Apple Pay o Google Pay a través de Stripe</p>
+
+          <ul class="garantias">
+            <li>✓ Pago 100 % seguro</li>
+            <li>✓ 30 días para devolverlo</li>
+            <li>✓ 3 años de garantía</li>
+          </ul>
+
+          <details class="acordeon" open>
+            <summary>Qué incluye</summary>
+            <p id="incluye"></p>
+          </details>
+          <details class="acordeon">
+            <summary>Cómo funciona</summary>
+            <p>Clava la estaca en el jardín o ponlo en el suelo apuntando a la pared, enchúfalo y elige el efecto con el mando. Cuanto más lejos lo pongas, más superficie cubre. Con el temporizador se enciende solo cada noche.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="bloque beneficios">
+        <h2>La casa más bonita de la calle</h2>
+        <div class="tarjetas">
+          <article><span class="icono">🪜</span><h3>Sin escaleras ni enredos</h3><p>Olvídate de colgar metros de luces por la fachada. Lo apuntas, lo enchufas y listo.</p></article>
+          <article><span class="icono">❄️</span><h3>Efecto que se ve desde la calle</h3><p>Copos en movimiento que cubren toda la pared. Los vecinos van a preguntar.</p></article>
+          <article><span class="icono">🏠</span><h3>Fuera y dentro de casa</h3><p>Fachada, jardín, terraza, salón o el cuarto de los niños.</p></article>
+          <article><span class="icono">🎁</span><h3>Regalo de Navidad y Reyes</h3><p>Un detalle que se nota en cuanto se enciende. Llega bien embalado y con instrucciones en español.</p></article>
+        </div>
+      </section>
+
+      <section class="bloque comparativa">
+        <h2>Guirnaldas de luces vs. Nevia</h2>
+        <table>
+          <thead><tr><th></th><th>Guirnaldas</th><th class="destacado">Nevia</th></tr></thead>
+          <tbody>
+            <tr><td>Tiempo de instalación</td><td>1–3 horas</td><td class="destacado">1 minuto</td></tr>
+            <tr><td>Escaleras y clavos</td><td>Sí</td><td class="destacado">No</td></tr>
+            <tr><td>Se enredan al guardarlas</td><td>Siempre</td><td class="destacado">Nunca</td></tr>
+            <tr><td>Cubre toda la fachada</td><td>Necesitas muchas</td><td class="destacado">Con uno</td></tr>
+            <tr><td>Precio</td><td>40–100 €</td><td class="destacado" id="precio-comparativa"></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="bloque pasos">
+        <h2>Así de fácil</h2>
+        <ol>
+          <li><span>1</span><p>Clava la estaca en el jardín o pon la base en el suelo.</p></li>
+          <li><span>2</span><p>Apúntalo a la fachada o a la pared y enchúfalo.</p></li>
+          <li><span>3</span><p>Elige el efecto con el mando y programa el temporizador.</p></li>
+        </ol>
+      </section>
+
+      <section class="bloque faq">
+        <h2>Preguntas frecuentes</h2>
+        <details class="acordeon"><summary>¿Se puede dejar fuera con lluvia?</summary><p>Sí. El proyector tiene protección IP65 contra lluvia y polvo. Deja el adaptador de corriente en un lugar resguardado o en una caja estanca.</p></details>
+        <details class="acordeon"><summary>¿Cuánto espacio cubre?</summary><p>Depende de la distancia: a unos 5–8 metros de la pared cubre una fachada normal de una casa.</p></details>
+        <details class="acordeon"><summary>¿Sirve para dentro de casa?</summary><p>Sí. En el salón o en el dormitorio crea un ambiente de nieve precioso. Ponlo con la base en el suelo o en un mueble.</p></details>
+        <details class="acordeon"><summary>¿Llega antes de Navidad?</summary><p>Entre 3 y 6 días laborables a la península. La barra de arriba te dice cuántos días quedan para pedirlo y recibirlo a tiempo para Navidad o para Reyes.</p></details>
+        <details class="acordeon"><summary>¿Y si no me convence?</summary><p>Tienes 30 días para devolverlo y te reembolsamos el importe completo.</p></details>
+      </section>
+
+      <section class="cta-final">
+        <h2>Esta Navidad, que nieve en tu casa</h2>
+        <p>Envío gratis, 30 días para probarlo y 3 años de garantía.</p>
+        <button class="btn btn-grande" data-subir>Quiero el mío</button>
+      </section>
+    </div>
+
+    <!-- ===== Cuenta ===== -->
+    <section id="vista-cuenta" class="vista oculto">
+      <div class="tarjeta-form">
+        <div class="tabs">
+          <button class="tab activa" data-tab="login">Iniciar sesión</button>
+          <button class="tab" data-tab="registro">Crear cuenta</button>
+        </div>
+        <form id="form-login" class="form" novalidate>
+          <label>Correo electrónico <input name="email" type="email" required autocomplete="email"></label>
+          <label>Contraseña <input name="password" type="password" required autocomplete="current-password"></label>
+          <p class="error" data-error></p>
+          <button class="btn" type="submit">Entrar</button>
+        </form>
+        <form id="form-registro" class="form oculto" novalidate>
+          <label>Nombre completo <input name="nombre" required autocomplete="name"></label>
+          <label>Correo electrónico <input name="email" type="email" required autocomplete="email"></label>
+          <label>Contraseña <small>mín. 8 caracteres, una letra y un número</small>
+            <input name="password" type="password" required autocomplete="new-password"></label>
+          <label>Repetir contraseña <input name="password2" type="password" required autocomplete="new-password"></label>
+          <label>Dirección de envío <input name="direccion" required autocomplete="street-address"></label>
+          <label class="check"><input name="terminos" type="checkbox"> Acepto los términos y la política de privacidad</label>
+          <p class="error" data-error></p>
+          <button class="btn" type="submit">Crear cuenta</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Checkout ===== -->
+    <section id="vista-checkout" class="vista oculto">
+      <div class="tarjeta-form">
+        <h2>Finalizar compra</h2>
+        <div id="resumen-checkout"></div>
+        <form id="form-checkout" class="form" novalidate>
+          <label>Dirección de envío <input name="direccion" required></label>
+          <label>Método de pago
+            <select name="pago">
+              <option value="Tarjeta">Tarjeta</option>
+              <option value="Bizum">Bizum</option>
+              <option value="PayPal">PayPal</option>
+            </select>
+          </label>
+          <p class="error" data-error></p>
+          <button class="btn" type="submit">Confirmar pedido</button>
+          <p class="nota">Demo: no se realiza ningún cobro real.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Pedidos ===== -->
+    <section id="vista-pedidos" class="vista oculto">
+      <div class="contenedor-estrecho">
+        <h2>Mis pedidos</h2>
+        <div id="lista-pedidos"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="marca">Nev<em>ia</em></p>
+    <p class="pie-enlaces">
+      <a href="legal.html#envios">Envíos y devoluciones</a>
+      <a href="legal.html#condiciones">Condiciones de venta</a>
+      <a href="legal.html#aviso-legal">Aviso legal</a>
+      <a href="legal.html#privacidad">Privacidad</a>
+      <a href="legal.html#cookies">Cookies</a>
+      <a id="enlace-contacto" href="#">Contacto</a>
+    </p>
+  </footer>
+
+  <!-- Aviso de cookies (solo aparece si hay píxel de Meta configurado) -->
+  <div id="cookies" class="cookies oculto" role="dialog" aria-label="Aviso de cookies">
+    <p>Usamos cookies de medición publicitaria (Meta) para mejorar nuestros anuncios. <a href="legal.html#cookies">Más información</a></p>
+    <div class="cookies-botones">
+      <button class="btn btn-sec-claro" id="cookies-no">Rechazar</button>
+      <button class="btn" id="cookies-si">Aceptar</button>
+    </div>
+  </div>
+
+  <!-- Barra fija en móvil -->
+  <div class="barra-movil" id="barra-movil">
+    <span id="barra-precio"></span>
+    <button class="btn" data-subir>Comprar ahora</button>
+  </div>
+
+  <!-- Carrito -->
+  <aside id="carrito" class="carrito" aria-hidden="true">
+    <div class="carrito-cab">
+      <h2>Tu carrito</h2>
+      <button id="cerrar-carrito" class="btn-icono" aria-label="Cerrar">×</button>
+    </div>
+    <div class="envio-gratis">🚚 Tienes <strong>envío gratis</strong></div>
+    <ul id="items-carrito" class="items"></ul>
+    <div class="carrito-pie">
+      <p class="total"><span>Total</span><strong id="total">0,00 €</strong></p>
+      <button id="btn-checkout" class="btn">Tramitar pedido</button>
+      <p class="nota">Pago seguro · 30 días de devolución</p>
+    </div>
+  </aside>
+  <div id="velo" class="velo oculto"></div>
+  <div id="aviso" class="aviso" role="status"></div>
+
+  <script src="productos.js"></script>
+  <script src="medicion.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
